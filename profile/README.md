@@ -38,6 +38,14 @@ flowchart LR
     AUD --> DDB
 ```
 
+## En funcionamiento
+
+| Pago aprobado y descarga desbloqueada | Auditoría del flujo |
+|---|---|
+| ![Solicitud pagada](https://raw.githubusercontent.com/golden-oddjobs/golden-oddjobs-infra/main/docs/evidencias/app-4-pagada.png) | ![Auditoría](https://raw.githubusercontent.com/golden-oddjobs/golden-oddjobs-infra/main/docs/evidencias/app-6-auditoria.png) |
+
+Toda la infraestructura se recrea desde código: 119 recursos, 105 de ellos en AWS, partiendo de una cuenta vacía y sin configuración manual en AWS. La prueba completa, con capturas, tiempos y logs, está en [`golden-oddjobs-infra/docs/evidencias`](https://github.com/golden-oddjobs/golden-oddjobs-infra/blob/main/docs/evidencias/README.md).
+
 ## Repositorios
 
 | Repositorio | Responsabilidad | Tecnologías |
